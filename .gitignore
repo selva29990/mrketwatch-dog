@@ -1,0 +1,40 @@
+# Environment / secrets
+.env
+.env.*
+*.key
+
+# Generated data -- never commit personal portfolio, DB, or caches
+stock_alerts.db
+market-watchdog.db
+instrument_mapping.json
+positions.json
+raw_response_debug.json
+raw_instruments_debug.json
+Selva_Portfolio*.xlsx
+run_log.txt
+tokens.txt
+your_db_file.db
+market_watchdog.backup_*
+sp500_constituents.json
+response.json
+rows
+demo.html
+inspect.py
+pick_starters.py
+migrate_framework.py
+schema_framework.sql
+quant_screener/
+tokens.txt 
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+*.DB
+
