@@ -27,7 +27,14 @@ Actively investing means watching for the moments that matter — earnings beats
 - A separate daily "market close" digest, summarizing macro news across 7 global markets (USA, EU, South Korea, India, China, Singapore, UAE)
 
 ---
-
+ 
+## Screenshots
+ 
+| Web Dashboard | Mobile Alert |
+|---|---|
+| ![Dashboard](demo/Dashboard-Overview.png) | ![Pushover Alert](demo/Pushover.jpeg) |
+ 
+---
 ## Architecture
 
 ```mermaid
